@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Cybersecurity engineer · Security researcher · CTF player</strong><br>
-  <a href="https://vishnu-durgesh-security-portfolio.sablethyme5.chatgpt.site">Portfolio</a> ·
+  <a href="https://vishnudurgesh2709.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/vishnu-durgesh-6a610b282">LinkedIn</a> ·
   <a href="https://ctftime.org/team/151859">CTFtime</a> ·
   <a href="mailto:vishnudurgesh2709@gmail.com">Email</a>
@@ -26,7 +26,7 @@ I'm pursuing a B.Tech in Cybersecurity & Blockchain Technology at SASTRA Deemed 
 | [SysmonStreamer Agent](https://github.com/VishnuDurgesh2709/SysmonStreamer-Agent) | A Windows telemetry agent that selects the matching Sysmon track and streams events over TLS. |
 | [Custom RTP](https://github.com/VishnuDurgesh2709/Custom-RTP) | A Java transport protocol over UDP exploring acknowledgments, flow control, and connection state. |
 
-Explore the projects visually on [my portfolio](https://vishnu-durgesh-security-portfolio.sablethyme5.chatgpt.site), or browse [all repositories](https://github.com/VishnuDurgesh2709?tab=repositories).
+Explore the projects visually on [my portfolio](https://vishnudurgesh2709.github.io/), or browse [all repositories](https://github.com/VishnuDurgesh2709?tab=repositories).
 
 ## Capture the flag
 
@@ -41,6 +41,6 @@ I compete with **[1nf1n1ty](https://ctftime.org/team/151859)**, the SASTRA Unive
 ---
 
 <p align="center">
-  <a href="https://vishnu-durgesh-security-portfolio.sablethyme5.chatgpt.site"><strong>Visit my portfolio</strong></a> ·
+  <a href="https://vishnudurgesh2709.github.io/"><strong>Visit my portfolio</strong></a> ·
   <a href="mailto:vishnudurgesh2709@gmail.com"><strong>Get in touch</strong></a>
 </p>
